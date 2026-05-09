@@ -1,2 +1,2 @@
 # q1-gpt
-q1fpt-desktop
+q1gpt-desktop
